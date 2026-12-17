@@ -76,4 +76,3 @@ Model notices are available with the [offline speech assets](Assets/StreamingAss
 ## Contributors
 
 - Ayush Narayan
-- K Gaurav Ganesh Shetty

@@ -1,0 +1,7 @@
+{
+  "name":"ISL.Quest.Editor",
+  "references":["ISL.Runtime","ISL.Quest","Oculus.VR","Oculus.VR.Editor","meta.xr.mrutilitykit","Meta.XR.EnvironmentDepth","Unity.InferenceEngine","Unity.XR.Management","Unity.XR.Management.Editor","Unity.XR.OpenXR","Unity.XR.OpenXR.Editor"],
+  "includePlatforms":["Editor"],
+  "defineConstraints":["ISL_QUEST"],
+  "versionDefines":[{"name":"com.meta.xr.mrutilitykit","expression":"85.0.0","define":"ISL_QUEST"}]
+}

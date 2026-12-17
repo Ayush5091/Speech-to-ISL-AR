@@ -1,0 +1,8 @@
+{
+  "name": "ISL.Quest",
+  "rootNamespace": "ISL.Quest",
+  "references": ["ISL.Runtime", "meta.xr.mrutilitykit", "Meta.XR.EnvironmentDepth", "Oculus.VR", "Unity.InferenceEngine"],
+  "autoReferenced": true,
+  "defineConstraints": ["ISL_QUEST"],
+  "versionDefines": [{"name":"com.meta.xr.mrutilitykit","expression":"85.0.0","define":"ISL_QUEST"}]
+}

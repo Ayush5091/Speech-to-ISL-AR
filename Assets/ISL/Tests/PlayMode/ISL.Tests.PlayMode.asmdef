@@ -1,0 +1,5 @@
+{
+  "name": "ISL.Tests.PlayMode",
+  "references": ["ISL.Runtime", "Unity.ugui", "Unity.TextMeshPro", "Unity.InputSystem"],
+  "optionalUnityReferences": ["TestAssemblies"]
+}

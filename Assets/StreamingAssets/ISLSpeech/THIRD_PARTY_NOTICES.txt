@@ -1,0 +1,10 @@
+Offline English speech model: vosk-model-small-en-in-0.4, Alpha Cephei.
+Source: https://alphacephei.com/vosk/models
+Model and Vosk Android library: Apache License 2.0.
+Vosk Android: com.alphacephei:vosk-android:0.3.47
+Source: https://github.com/alphacep/vosk-api
+JNA 5.13.0 (transitive Android library): dual LGPL 2.1 / Apache License 2.0.
+Source: https://github.com/java-native-access/jna
+Apache 2.0 license: https://www.apache.org/licenses/LICENSE-2.0
+The model is bundled for offline use and extracted into app-private storage on first use.
+Speech accuracy is not guaranteed; retain consent for microphone use.

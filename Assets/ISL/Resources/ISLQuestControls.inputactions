@@ -1,0 +1,189 @@
+{
+  "name": "ISLQuestControls",
+  "maps": [
+    {
+      "name": "ISLQuestControls",
+      "actions": [
+        {
+          "name": "RightHandtrigger",
+          "type": "PassThrough",
+          "expectedControlType": "Axis"
+        },
+        {
+          "name": "RightHandgrip",
+          "type": "PassThrough",
+          "expectedControlType": "Axis"
+        },
+        {
+          "name": "RightHandprimaryButton",
+          "type": "PassThrough",
+          "expectedControlType": "Button"
+        },
+        {
+          "name": "RightHandsecondaryButton",
+          "type": "PassThrough",
+          "expectedControlType": "Button"
+        },
+        {
+          "name": "RightHandthumbstick",
+          "type": "PassThrough",
+          "expectedControlType": "Vector2"
+        },
+        {
+          "name": "RightHandpointerPosition",
+          "type": "PassThrough",
+          "expectedControlType": "Vector3"
+        },
+        {
+          "name": "RightHandpointerRotation",
+          "type": "PassThrough",
+          "expectedControlType": "Quaternion"
+        },
+        {
+          "name": "RightHandisTracked",
+          "type": "PassThrough",
+          "expectedControlType": "Button"
+        },
+        {
+          "name": "LeftHandtrigger",
+          "type": "PassThrough",
+          "expectedControlType": "Axis"
+        },
+        {
+          "name": "LeftHandgrip",
+          "type": "PassThrough",
+          "expectedControlType": "Axis"
+        },
+        {
+          "name": "LeftHandprimaryButton",
+          "type": "PassThrough",
+          "expectedControlType": "Button"
+        },
+        {
+          "name": "LeftHandsecondaryButton",
+          "type": "PassThrough",
+          "expectedControlType": "Button"
+        },
+        {
+          "name": "LeftHandthumbstick",
+          "type": "PassThrough",
+          "expectedControlType": "Vector2"
+        },
+        {
+          "name": "LeftHandpointerPosition",
+          "type": "PassThrough",
+          "expectedControlType": "Vector3"
+        },
+        {
+          "name": "LeftHandpointerRotation",
+          "type": "PassThrough",
+          "expectedControlType": "Quaternion"
+        },
+        {
+          "name": "LeftHandisTracked",
+          "type": "PassThrough",
+          "expectedControlType": "Button"
+        }
+      ],
+      "bindings": [
+        {
+          "path": "<OculusTouchController>{RightHand}/trigger",
+          "action": "RightHandtrigger",
+          "isComposite": false,
+          "isPartOfComposite": false
+        },
+        {
+          "path": "<OculusTouchController>{RightHand}/grip",
+          "action": "RightHandgrip",
+          "isComposite": false,
+          "isPartOfComposite": false
+        },
+        {
+          "path": "<OculusTouchController>{RightHand}/primaryButton",
+          "action": "RightHandprimaryButton",
+          "isComposite": false,
+          "isPartOfComposite": false
+        },
+        {
+          "path": "<OculusTouchController>{RightHand}/secondaryButton",
+          "action": "RightHandsecondaryButton",
+          "isComposite": false,
+          "isPartOfComposite": false
+        },
+        {
+          "path": "<OculusTouchController>{RightHand}/thumbstick",
+          "action": "RightHandthumbstick",
+          "isComposite": false,
+          "isPartOfComposite": false
+        },
+        {
+          "path": "<OculusTouchController>{RightHand}/pointerPosition",
+          "action": "RightHandpointerPosition",
+          "isComposite": false,
+          "isPartOfComposite": false
+        },
+        {
+          "path": "<OculusTouchController>{RightHand}/pointerRotation",
+          "action": "RightHandpointerRotation",
+          "isComposite": false,
+          "isPartOfComposite": false
+        },
+        {
+          "path": "<OculusTouchController>{RightHand}/isTracked",
+          "action": "RightHandisTracked",
+          "isComposite": false,
+          "isPartOfComposite": false
+        },
+        {
+          "path": "<OculusTouchController>{LeftHand}/trigger",
+          "action": "LeftHandtrigger",
+          "isComposite": false,
+          "isPartOfComposite": false
+        },
+        {
+          "path": "<OculusTouchController>{LeftHand}/grip",
+          "action": "LeftHandgrip",
+          "isComposite": false,
+          "isPartOfComposite": false
+        },
+        {
+          "path": "<OculusTouchController>{LeftHand}/primaryButton",
+          "action": "LeftHandprimaryButton",
+          "isComposite": false,
+          "isPartOfComposite": false
+        },
+        {
+          "path": "<OculusTouchController>{LeftHand}/secondaryButton",
+          "action": "LeftHandsecondaryButton",
+          "isComposite": false,
+          "isPartOfComposite": false
+        },
+        {
+          "path": "<OculusTouchController>{LeftHand}/thumbstick",
+          "action": "LeftHandthumbstick",
+          "isComposite": false,
+          "isPartOfComposite": false
+        },
+        {
+          "path": "<OculusTouchController>{LeftHand}/pointerPosition",
+          "action": "LeftHandpointerPosition",
+          "isComposite": false,
+          "isPartOfComposite": false
+        },
+        {
+          "path": "<OculusTouchController>{LeftHand}/pointerRotation",
+          "action": "LeftHandpointerRotation",
+          "isComposite": false,
+          "isPartOfComposite": false
+        },
+        {
+          "path": "<OculusTouchController>{LeftHand}/isTracked",
+          "action": "LeftHandisTracked",
+          "isComposite": false,
+          "isPartOfComposite": false
+        }
+      ]
+    }
+  ],
+  "controlSchemes": []
+}

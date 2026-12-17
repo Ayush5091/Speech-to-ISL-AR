@@ -1,0 +1,154 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: ef24c16bc99b2f04e94cf3e7303c023a, type: 3}
+  m_Name: SignLexicon
+  m_EditorClassIdentifier: Assembly-CSharp::ISL.SignLexicon
+  Words:
+  - Gloss: I
+    Clip: {fileID: -623603649343465320, guid: df8395cdb5e98ba46838e236a4da637d, type: 3}
+  - Gloss: YOU
+    Clip: {fileID: -623603649343465320, guid: d413af36580050c45a71a1ee485ecc24, type: 3}
+  - Gloss: EAT
+    Clip: {fileID: -623603649343465320, guid: 7c7131a0d13e73545a774b9a023c1dd6, type: 3}
+  - Gloss: GO
+    Clip: {fileID: -623603649343465320, guid: ae81cb92ba64ef643b579df0a801967f, type: 3}
+  - Gloss: HOME
+    Clip: {fileID: -623603649343465320, guid: d4414fdc560200346ab8075b08c817a8, type: 3}
+  - Gloss: BAD
+    Clip: {fileID: -7234599956954852857, guid: bcbf81cf140b82947897525a42d25cae, type: 3}
+  - Gloss: BOOK
+    Clip: {fileID: -7234599956954852857, guid: 38e42f2dc2db13e49a8fb3b224a9e995, type: 3}
+  - Gloss: COME
+    Clip: {fileID: -7234599956954852857, guid: e0838b5288a3d824091ae472ebcb8751, type: 3}
+  - Gloss: DRINK
+    Clip: {fileID: -7234599956954852857, guid: c0c931265192e2b48847b6dd005c33b2, type: 3}
+  - Gloss: FATHER
+    Clip: {fileID: -7234599956954852857, guid: 73c7519736e5a824cbf131d6a5fd3940, type: 3}
+  - Gloss: FRIEND
+    Clip: {fileID: -7234599956954852857, guid: f12276791a56d9c4eaf695afec68f9f1, type: 3}
+  - Gloss: GOOD
+    Clip: {fileID: -7234599956954852857, guid: ae67c977de52797419b5af2d28cf4847, type: 3}
+  - Gloss: HAPPY
+    Clip: {fileID: -7234599956954852857, guid: 0b12c686ab0b96f4f82f1a2dc180a65b, type: 3}
+  - Gloss: HELLO
+    Clip: {fileID: -7234599956954852857, guid: e5b3dcde623b7074a8cf1adb9cc6d4a6, type: 3}
+  - Gloss: HELP
+    Clip: {fileID: -7234599956954852857, guid: 813a03407b0ebdd49a3ec0362ca31e1f, type: 3}
+  - Gloss: HOW
+    Clip: {fileID: -7234599956954852857, guid: 3f3a83cbb7979274b87e6e8a1e24abbf, type: 3}
+  - Gloss: MORNING
+    Clip: {fileID: -7234599956954852857, guid: f16a63cb28075c24ab7ea814d4382175, type: 3}
+  - Gloss: MOTHER
+    Clip: {fileID: -7234599956954852857, guid: 3d91792fc8478334fa200ed30b58f7dd, type: 3}
+  - Gloss: NAME
+    Clip: {fileID: -7234599956954852857, guid: 644535beb3fdb1c4fb0af98cca64872d, type: 3}
+  - Gloss: NIGHT
+    Clip: {fileID: -7234599956954852857, guid: 38a1a89f9bffe6c468c2540333452493, type: 3}
+  - Gloss: NO
+    Clip: {fileID: -7234599956954852857, guid: e5b980330a3dde8468ceeb54bf17d606, type: 3}
+  - Gloss: PLEASE
+    Clip: {fileID: -7234599956954852857, guid: 1ac1b5f3256507b458f9c4088f5bd1ec, type: 3}
+  - Gloss: READ
+    Clip: {fileID: -7234599956954852857, guid: 48a5e3a147fecd64da2aa9f8ae486009, type: 3}
+  - Gloss: SAD
+    Clip: {fileID: -7234599956954852857, guid: 8be891c408a6d0346b08c7af5e7872f3, type: 3}
+  - Gloss: SCHOOL
+    Clip: {fileID: -7234599956954852857, guid: a5b188326d71e7c488db3a9bc2c155f3, type: 3}
+  - Gloss: SIT
+    Clip: {fileID: -7234599956954852857, guid: 3aa9bd02467e6e14e8a38fb6ca86fcd4, type: 3}
+  - Gloss: SLEEP
+    Clip: {fileID: -7234599956954852857, guid: 539828dc28e07ee46a98e2779e1298b1, type: 3}
+  - Gloss: SORRY
+    Clip: {fileID: -7234599956954852857, guid: 10f50cdbb7c89b44999e4de79ca0c764, type: 3}
+  - Gloss: STAND
+    Clip: {fileID: -7234599956954852857, guid: 077ec865bc2900749bc563b61d06d665, type: 3}
+  - Gloss: STOP
+    Clip: {fileID: -7234599956954852857, guid: 308930b7cd7654c42b1c83af08256d99, type: 3}
+  - Gloss: TEACHER
+    Clip: {fileID: -7234599956954852857, guid: c79ec2a86f80ad046ab8a23a2c60a4e6, type: 3}
+  - Gloss: THANK_YOU
+    Clip: {fileID: -7234599956954852857, guid: d13e639772a74dc4cbbf2074221423d0, type: 3}
+  - Gloss: TODAY
+    Clip: {fileID: -7234599956954852857, guid: 8576c653a8e2f7a49b7f8f1dc3dec471, type: 3}
+  - Gloss: TOMORROW
+    Clip: {fileID: -7234599956954852857, guid: d8147a956db22de4bbe9f65f421a7160, type: 3}
+  - Gloss: WATER
+    Clip: {fileID: -7234599956954852857, guid: 1d9125dec3dc25c4c83bd3da4822c912, type: 3}
+  - Gloss: WHAT
+    Clip: {fileID: -7234599956954852857, guid: ab59d2fcd2a6f064f98b2311206ed98d, type: 3}
+  - Gloss: WHEN
+    Clip: {fileID: -7234599956954852857, guid: ecd9ca4fa7245e943a6b75b9ec2c4c1d, type: 3}
+  - Gloss: WHERE
+    Clip: {fileID: -7234599956954852857, guid: 9fd55bfffcb5cb54eabe3599a3845ba9, type: 3}
+  - Gloss: WHO
+    Clip: {fileID: -7234599956954852857, guid: a78c61bee72f82d4ea159c41879cf908, type: 3}
+  - Gloss: WORK
+    Clip: {fileID: -7234599956954852857, guid: 9a7a7c8a235a30d47986d29e0d30abdf, type: 3}
+  - Gloss: WRITE
+    Clip: {fileID: -7234599956954852857, guid: e7070e9a82bfcef46bc17c5f2c433fb9, type: 3}
+  - Gloss: YES
+    Clip: {fileID: -7234599956954852857, guid: dba3d8767198d354e821764c6f2fc4a5, type: 3}
+  - Gloss: YESTERDAY
+    Clip: {fileID: -7234599956954852857, guid: 5246abf40412ae34ebaba5f940c7829f, type: 3}
+  Letters:
+  - Gloss: A
+    Clip: {fileID: -623603649343465320, guid: 2e8431a0ff8d4f4d887b4fc4e99ccc71, type: 3}
+  - Gloss: B
+    Clip: {fileID: -623603649343465320, guid: 8b025916fc5c416691cc3e6de5bb2cd3, type: 3}
+  - Gloss: C
+    Clip: {fileID: -623603649343465320, guid: f58aeff8159a4f209b80ea0a38693526, type: 3}
+  - Gloss: D
+    Clip: {fileID: -623603649343465320, guid: 8740559f1cce42619d525e8e27ccc0bd, type: 3}
+  - Gloss: E
+    Clip: {fileID: -623603649343465320, guid: 1359b894fa4b474f9e7a1419af0a936b, type: 3}
+  - Gloss: F
+    Clip: {fileID: -623603649343465320, guid: 9719202df4f0432c9a96727b006d0f70, type: 3}
+  - Gloss: G
+    Clip: {fileID: -623603649343465320, guid: 2174bb69f5754126b3caa2d0561daabb, type: 3}
+  - Gloss: H
+    Clip: {fileID: -623603649343465320, guid: 27b9cc19961e480585c07fb97860a888, type: 3}
+  - Gloss: I
+    Clip: {fileID: -623603649343465320, guid: 4810c2063072482086b3574377bd34c7, type: 3}
+  - Gloss: J
+    Clip: {fileID: -623603649343465320, guid: 59e5a3551c9c4c4eb5af52c82ff167a5, type: 3}
+  - Gloss: K
+    Clip: {fileID: -623603649343465320, guid: 08363d185ed34b3a916ec20f4f67c5f9, type: 3}
+  - Gloss: L
+    Clip: {fileID: -623603649343465320, guid: d519337e0f2f4f04b7667ab4627c2366, type: 3}
+  - Gloss: M
+    Clip: {fileID: -623603649343465320, guid: 9c54f71b981f497db957e5286202355d, type: 3}
+  - Gloss: N
+    Clip: {fileID: -623603649343465320, guid: 180f03a0267e43b4b5fea26de174e4a9, type: 3}
+  - Gloss: O
+    Clip: {fileID: -623603649343465320, guid: 850ae402103c41efa8a3ea7f19a144c9, type: 3}
+  - Gloss: P
+    Clip: {fileID: -623603649343465320, guid: e8cc9ef93d80484894e9239f0237e2c5, type: 3}
+  - Gloss: Q
+    Clip: {fileID: -623603649343465320, guid: 77e024a36b30476d9e02670a362bc142, type: 3}
+  - Gloss: R
+    Clip: {fileID: -623603649343465320, guid: af8caedab21b447f8236cd7129325f2e, type: 3}
+  - Gloss: S
+    Clip: {fileID: -623603649343465320, guid: 9de598a3d9a64adabf1d902da7bc3fa2, type: 3}
+  - Gloss: T
+    Clip: {fileID: -623603649343465320, guid: 95e59090880b4c9d90e8890dc2185a97, type: 3}
+  - Gloss: U
+    Clip: {fileID: -623603649343465320, guid: 63feb05a3e4e4a12a0c18103dcf631d0, type: 3}
+  - Gloss: V
+    Clip: {fileID: -623603649343465320, guid: f6bfde3998a2482f9c1d38123063fafb, type: 3}
+  - Gloss: W
+    Clip: {fileID: -623603649343465320, guid: 315da21e791d4f47a0b793f22f94909a, type: 3}
+  - Gloss: X
+    Clip: {fileID: -623603649343465320, guid: 7f64978a0fb14d589883d6b1f1a9497d, type: 3}
+  - Gloss: Y
+    Clip: {fileID: -623603649343465320, guid: 9488411c2cb447e28de543cade28b262, type: 3}
+  - Gloss: Z
+    Clip: {fileID: -623603649343465320, guid: b402c4f8f4934092b4f2d97ec8c1a10f, type: 3}

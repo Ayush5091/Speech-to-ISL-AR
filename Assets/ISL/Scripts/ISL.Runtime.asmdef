@@ -1,0 +1,12 @@
+{
+  "name": "ISL.Runtime",
+  "rootNamespace": "ISL",
+  "references": [
+    "Unity.InputSystem",
+    "Unity.TextMeshPro",
+    "Unity.ugui",
+    "Unity.XR.ARFoundation",
+    "Unity.XR.ARSubsystems"
+  ],
+  "autoReferenced": true
+}

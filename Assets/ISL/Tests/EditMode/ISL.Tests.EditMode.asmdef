@@ -1,0 +1,6 @@
+{
+  "name": "ISL.Tests.EditMode",
+  "references": ["ISL.Runtime"],
+  "includePlatforms": ["Editor"],
+  "optionalUnityReferences": ["TestAssemblies"]
+}

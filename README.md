@@ -32,4 +32,3 @@ Run the tests from Unity's **Test Runner**. They exercise software behavior incl
 ## Contributors
 
 - Ayush Narayan
-- K Gaurav Ganesh Shetty
